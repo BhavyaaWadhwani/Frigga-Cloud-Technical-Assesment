@@ -138,7 +138,7 @@ split-ledger/
   `![Dashboard Overview](./screenshots/dashboard.png)`
 * **Adding a Shared Expense & Category Filtering:**
   `![Expense Ledger](./screenshots/expense-list.png)`
-* **Demo Video / Live Walkthrough:** [Add Loom / Google Drive Link Here]
+* 
 
 ---
 
